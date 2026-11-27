@@ -18,6 +18,39 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: {
+      es: 'Kanna Cocina',
+      en: 'Kanna Cocina',
+    },
+    type: {
+      es: 'Sitio web y app de pedidos · Node.js',
+      en: 'Website & ordering web app · Node.js',
+    },
+    description: {
+      es: 'Landing page y web app para un negocio gastronómico de Buenos Aires (viandas, picadas y catering). Los clientes piden viandas semanales y pagan online, y el negocio se gestiona desde un panel de administración.',
+      en: 'Landing page and web app for a Buenos Aires food business (meal plans, platters and catering). Customers order weekly meal plans and pay online, and the business is run from an admin panel.',
+    },
+    highlights: {
+      es: [
+        'Pagos online integrados con Mercado Pago.',
+        'Panel de administración para catálogo, pedidos y operación.',
+        'Cuentas de cliente con historial de pedidos y solicitud de cotizaciones.',
+        'Deploy en Vercel con base de datos PostgreSQL en Supabase.',
+      ],
+      en: [
+        'Online payments integrated with Mercado Pago.',
+        'Admin panel for catalog, orders and operations.',
+        'Customer accounts with order history, plus quote requests.',
+        'Deployed on Vercel with a PostgreSQL database on Supabase.',
+      ],
+    },
+    tags: ['Node.js', 'JavaScript', 'PostgreSQL', 'Supabase', 'Mercado Pago', 'Vercel'],
+    liveUrl: 'https://kannacocina.com.ar',
+    // Repositorio privado: no se enlaza.
+    repoUrl: null,
+    year: '2026',
+  },
+  {
+    title: {
       es: 'Sistema de Gestión de Repuestos',
       en: 'Auto Parts Management System',
     },

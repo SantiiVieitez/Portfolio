@@ -22,8 +22,8 @@ export const experience: ExperienceItem[] = [
       en: 'Meridional Seguros · Buenos Aires',
     },
     period: {
-      es: 'Junio 2025 — Actualidad',
-      en: 'June 2025 — Present',
+      es: 'Julio 2025 — Actualidad',
+      en: 'July 2025 — Present',
     },
     current: true,
     bullets: {
