@@ -103,7 +103,7 @@ export const projects: Project[] = [
       ],
     },
     tags: ['Next.js', 'React'],
-    liveUrl: 'https://web-mass-importadores.vercel.app',
+    liveUrl: 'https://massimportadores.com.ar',
     // Repositorio privado: no se enlaza para no mostrar un 404 a los visitantes.
     // Si lo hacés público, agregá aquí: 'https://github.com/SantiiVieitez/Web-MassImportadores'
     repoUrl: null,
